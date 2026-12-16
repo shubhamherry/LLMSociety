@@ -1,4 +1,4 @@
-PROJECT_NAME = "lmsociety"
+PROJECT_NAME = "llmsociety"
 
 
 def setup_phoenix():
