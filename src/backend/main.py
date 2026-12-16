@@ -27,7 +27,7 @@ app = FastAPI()
 
 FastAPIInstrumentor.instrument_app(app)
 
-tracer = trace.get_tracer("lmsociety")
+tracer = trace.get_tracer("llmsociety")
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["*"],
