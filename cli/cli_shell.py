@@ -8,7 +8,7 @@ Welcome to LLMs World, watch how society of llms evolve over time!
 
 @shell(prompt="llmsociety/> ", intro=message)
 def llmsociety():
-    """Main entry point for lms."""
+    """Main entry point for LLMSociety."""
     pass
 
 
