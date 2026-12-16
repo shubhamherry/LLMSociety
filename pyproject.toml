@@ -1,5 +1,5 @@
 [project]
-name = "lmsociety"
+name = "llmsociety"
 version = "0.1.0"
 description = "A multi-agent LLM debate simulation platform"
 readme = "README.md"
@@ -38,7 +38,7 @@ dependencies = [
 ignore = ["E402"]
 
 #[project.scripts]
-#lmsociety = "cli_app.cli_shell:lmsociety"
+#llmsociety = "cli.cli_shell:llmsociety"
 
 #[build-system]
 #requires = ["setuptools", "wheel"]

@@ -1,8 +1,8 @@
-# LMSociety — Society of LLMs
+# LLMSociety — Society of LLMs
 
 A multi-agent LLM debate simulation platform where AI personas with distinct perspectives deliberate on real-world topics — like a parliament of language models.
 
-LMSociety orchestrates multiple LLM agents (Philosopher, Engineer, Government, Citizen) across heterogeneous models (Gemini, DeepSeek, GPT-OSS, MiniMax), enabling structured multi-round debates with persistent memory via ChromaDB vector storage. Each agent reasons through DSPy's `ChainOfThought` prompting within its own model context, producing a sequential pipeline of ethical analysis → technical planning → regulatory review → citizen feedback.
+LLMSociety orchestrates multiple LLM agents (Philosopher, Engineer, Government, Citizen) across heterogeneous models (Gemini, DeepSeek, GPT-OSS, MiniMax), enabling structured multi-round debates with persistent memory via ChromaDB vector storage. Each agent reasons through DSPy's `ChainOfThought` prompting within its own model context, producing a sequential pipeline of ethical analysis → technical planning → regulatory review → citizen feedback.
 
 ## Architecture
 
@@ -57,7 +57,7 @@ Proposal
 ## Project Structure
 
 ```
-LMSociety/
+LLMSociety/
 ├── src/
 │   ├── backend/
 │   │   ├── agents/
@@ -70,7 +70,7 @@ LMSociety/
 │   │   ├── llm/
 │   │   │   └── models.py           # LLM registry (Gemini, DeepSeek, GPT-OSS, MiniMax)
 │   │   ├── society/
-│   │   │   └── lmsociety.py        # Core 4-agent pipeline (SocietyOfFour)
+│   │   │   └── llmsociety.py       # Core 4-agent pipeline (SocietyOfFour)
 │   │   ├── vector_store/
 │   │   │   └── chroma_store.py     # ChromaDB store & retrieval
 │   │   └── main.py                 # FastAPI app with debate endpoints
@@ -96,8 +96,8 @@ LMSociety/
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/LMSociety.git
-cd LMSociety
+git clone https://github.com/shubhamherry/LLMSociety.git
+cd LLMSociety
 
 # Install Python dependencies
 uv sync

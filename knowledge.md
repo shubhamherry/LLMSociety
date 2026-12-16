@@ -1,11 +1,11 @@
-# LMSociety — Project Knowledge
+# LLMSociety — Project Knowledge
 
 ## What This Is
 A simulation of an LLM "society" where multiple LLM agents (with different personas) debate and interact like humans. Built with a Python backend (FastAPI + DSPy) and a React frontend.
 
 ## Architecture
 - **`main.py`** — FastAPI WebSocket server (currently uses mock data, not connected to real DSPy pipeline)
-- **`backend/src/society/lmsociety.py`** — Core DSPy society logic: linear pipeline of 4 agents (Philosopher → Engineer → Government → Citizen)
+- **`backend/src/society/llmsociety.py`** — Core DSPy society logic: linear pipeline of 4 agents (Philosopher → Engineer → Government → Citizen)
 - **`backend/src/agents/models.py`** — DSPy agent/signature definitions
 - **`backend/src/agents/llm_call.py`** — Legacy LangChain-based LLM calls (superseded by DSPy)
 - **`frontend/`** — React + Vite + TypeScript + Tailwind CSS + shadcn/ui — shows agent cards and messages via WebSocket
@@ -43,8 +43,8 @@ npm run lint     # ESLint
 - `HF_TOKEN` — for HuggingFace models
 
 ## Conventions & Gotchas
-- `pyproject.toml` project name is still `"rizzler"` — should be updated to `"lmsociety"`
-- The FastAPI WebSocket server (`main.py`) and the DSPy society (`lmsociety.py`) are **not yet connected** — the server sends mock/placeholder messages
+- `pyproject.toml` project name is `"llmsociety"`
+- The FastAPI WebSocket server (`main.py`) and the DSPy society (`llmsociety.py`) are **not yet connected** — the server sends mock/placeholder messages
 - Agent names differ between server (Philosopher, Scientist, Economist) and DSPy pipeline (Philosopher, Engineer, Government, Citizen)
 - CLI entry point in `pyproject.toml` is commented out
 - Frontend connects to WebSocket at `ws://localhost:8000/ws/society`
