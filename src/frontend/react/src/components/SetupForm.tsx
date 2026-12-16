@@ -49,7 +49,7 @@ export default function SetupForm({ onStart, isLoading }: SetupFormProps) {
         {/* Title */}
         <div className="text-center">
           <h1 className="bg-gradient-to-r from-violet-400 via-cyan-400 to-emerald-400 bg-clip-text text-4xl font-bold tracking-tight text-transparent">
-            ⚡ LMSociety
+            ⚡ LLMSociety
           </h1>
           <p className="mt-2 text-sm text-white/50">
             Set up a debate between AI agents with distinct perspectives
